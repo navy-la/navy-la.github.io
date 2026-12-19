@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zafran Aqeel Azizi Agung | Portfolio">
+  <meta name="theme-color" content="#071b3a">
+  <title>Zafran Aqeel Azizi Agung | Portfolio</title>
+  <style>
+    :root{
+      --navy:#071b3a;--navy2:#0d2d5c;--blue:#087cf0;--cyan:#39b9ff;
+      --ink:#13233b;--muted:#63728a;--line:#e5ebf3;--soft:#f4f8fd;
+      --white:#fff;--radius:22px;--shadow:0 18px 55px rgba(8,34,74,.10)
+    }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1140px,calc(100% - 40px));margin:auto}
+    .topline{height:4px;background:linear-gradient(90deg,var(--navy),var(--blue),var(--cyan))}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,235,243,.85)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.12em;color:var(--navy);font-size:1.22rem}
+    .brand-mark{width:38px;height:38px;display:grid;place-items:center;background:linear-gradient(145deg,#0c2d61,#087cf0);color:#fff;clip-path:polygon(50% 0,94% 25%,94% 75%,50% 100%,6% 75%,6% 25%);font-weight:900;font-size:1.05rem}
+    .brand small{display:block;font-size:.53rem;letter-spacing:.13em;color:#71819a;font-weight:700;margin-top:-3px}
+    .navlinks{display:flex;align-items:center;gap:27px;font-size:.9rem;font-weight:650;color:#52627a}
+    .navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:12px 19px;font-weight:750;font-size:.9rem;transition:.2s}
+    .nav-cta,.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(8,124,240,.22)}
+    .nav-cta:hover,.btn-primary:hover{background:#0067d5;transform:translateY(-2px)}
+    .menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-size:1.1rem}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 20%,rgba(20,135,255,.25),transparent 28%),linear-gradient(125deg,#061832 0%,#0a2852 58%,#0a4a91 100%);color:#fff;padding:100px 0 94px}
+    .hero:after{content:"";position:absolute;width:510px;height:510px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-120px;top:-210px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:65px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9dd7ff;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:25px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:20px 0}
+    h1 span{color:#54baff}.hero p{max-width:600px;color:#d1e0f4;font-size:1.08rem;margin:0 0 30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(255,255,255,.36);color:#fff}.btn-outline:hover{background:rgba(255,255,255,.1)}
+    .hero-note{margin-top:30px;color:#a9bfdc;font-size:.82rem}
+    .hero-visual{display:grid;place-items:center;min-height:330px;position:relative}
+    .hex{width:min(300px,75vw);aspect-ratio:1;clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);background:linear-gradient(145deg,#fff 0%,#77caff 36%,#087cf0 68%,#0a2c60 100%);display:grid;place-items:center;filter:drop-shadow(0 22px 35px rgba(0,0,0,.22))}
+    .hex-inner{width:94%;height:94%;clip-path:inherit;background:linear-gradient(145deg,#0b2b5a,#071a37);display:grid;place-items:center}
+    .hex-inner b{font-size:8.5rem;line-height:1;color:#fff;font-weight:900;letter-spacing:-.12em;text-shadow:7px 7px 0 rgba(8,124,240,.55);transform:translateX(-5px)}
+    .float-tag{position:absolute;right:0;bottom:28px;padding:12px 16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);border-radius:14px;color:#e8f5ff;font-size:.8rem;font-weight:700}
+    .stats{background:#fff;border-bottom:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0}
+    .stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;color:var(--navy);font-size:1rem}.stat span{font-size:.8rem;color:var(--muted)}
+    section{padding:88px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.kicker{color:var(--blue);font-size:.75rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;color:var(--navy);margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .services{background:var(--soft)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 5px 20px rgba(12,42,80,.035);transition:.22s}
+    .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8def7}
+    .icon{width:48px;height:48px;border-radius:15px;background:#eaf4ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px}
+    .card h3{color:var(--navy);font-size:1.12rem;margin:0 0 8px}.card p{color:var(--muted);font-size:.91rem;margin:0 0 14px}
+    .chips{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#f1f6fc;color:#49617f;border-radius:999px;padding:5px 9px;font-size:.72rem;font-weight:650}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-panel{background:linear-gradient(145deg,#071b3a,#0d4381);border-radius:28px;padding:35px;color:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}
+    .about-panel .big{font-size:3rem;font-weight:900;letter-spacing:-.07em}.about-panel p{color:#c9def6;margin:0}
+    .about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .tick{font-size:.88rem;font-weight:700;color:#29415f}.tick:before{content:"✓";color:var(--blue);font-weight:900;margin-right:9px}
+    .process{background:#f7faff}.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:23px;border-left:3px solid var(--blue);background:#fff;border-radius:0 16px 16px 0}
+    .step b{display:block;color:var(--navy);margin-bottom:5px}.step span{font-size:.88rem;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,#071b3a,#0b3970);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:50px;align-items:center}
+    .contact h2{color:#fff}.contact p{color:#c5d7ed}.contact-box{background:#fff;color:var(--ink);padding:27px;border-radius:22px}
+    .contact-row{padding:13px 0;border-bottom:1px solid var(--line)}.contact-row:last-child{border:0}.contact-row small{display:block;color:var(--muted);font-size:.75rem}.contact-row strong{color:var(--navy);font-size:.95rem}
+    footer{background:#041329;color:#a9bad0;padding:27px 0;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#fff;font-weight:850;letter-spacing:.12em}
+    @media(max-width:850px){.navlinks{gap:15px}.hero-grid{gap:25px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}}
+    @media(max-width:680px){.container{width:min(100% - 30px,540px)}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.nav-cta{display:none}
+      .hero{padding:70px 0 60px}.hero-grid{grid-template-columns:1fr;text-align:center}.hero .eyebrow{justify-content:center}.hero p{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.hero-visual{min-height:245px}.hex{width:210px}.hex-inner b{font-size:6rem}.float-tag{right:5%;bottom:8px}
+      .stats-grid{padding:18px 0}.stat strong{font-size:.85rem}.stat span{font-size:.68rem}section{padding:66px 0}.service-grid,.process-grid{grid-template-columns:1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.about-panel{min-height:240px}.ticks{grid-template-columns:1fr}.section-head{margin-bottom:30px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda" aria-label="NAVY Technology beranda">
+        <span class="brand-mark">N</span><span>NAVY<small>TECHNOLOGY</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#beranda" onclick="closeMenu()">Beranda</a><a href="#layanan" onclick="closeMenu()">Layanan</a>
+        <a href="#tentang" onclick="closeMenu()">Tentang</a><a href="#proses" onclick="closeMenu()">Cara Kerja</a><a href="#kontak" onclick="closeMenu()">Kontak</a>
+      </nav>
+      <a class="nav-cta" href="#kontak">Hubungi NAVY <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Technology & Digital Solutions</div>
+          <h1>Solusi teknologi,<br><span>lebih mudah.</span></h1>
+          <p>NAVY membantu kebutuhan teknologi melalui penyewaan perangkat, layanan elektronika, pengembangan IoT, dan solusi digital dalam satu tempat.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#layanan">Jelajahi layanan <span>→</span></a>
+            <a class="btn btn-outline" href="#kontak">Konsultasi kebutuhan</a>
+          </div>
+          <div class="hero-note">Praktis · Terintegrasi · Berorientasi solusi</div>
+        </div>
+        <div class="hero-visual" aria-label="Simbol N NAVY dalam bentuk heksagon">
+          <div class="hex"><div class="hex-inner"><b>N</b></div></div>
+          <div class="float-tag">Technology for everyday needs</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats"><div class="container stats-grid">
+      <div class="stat"><strong>Rental</strong><span>Perangkat dan perlengkapan</span></div>
+      <div class="stat"><strong>Development</strong><span>Hardware dan software</span></div>
+      <div class="stat"><strong>Supplies</strong><span>Komponen dan kebutuhan teknis</span></div>
+    </div></div>
+
+    <section class="services" id="layanan">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Apa yang kami kerjakan</div><h2>Satu tempat untuk berbagai kebutuhan teknologi.</h2><p>Mulai dari perangkat pendukung hingga pengembangan solusi sesuai kebutuhan.</p></div>
+        <div class="service-grid">
+          <article class="card"><div class="icon">⌁</div><h3>Technology Rental</h3><p>Penyewaan perlengkapan teknologi untuk kegiatan, pekerjaan, dan kebutuhan teknis.</p><div class="chips"><span class="chip">HDMI / VGA</span><span class="chip">Kabel power</span><span class="chip">HT</span><span class="chip">Power station</span><span class="chip">Emergency light</span></div></article>
+          <article class="card"><div class="icon">▦</div><h3>Electronics Services</h3><p>Layanan perakitan dan pengerjaan perangkat elektronik dari prototipe hingga perakitan PCB.</p><div class="chips"><span class="chip">PCB assembly</span><span class="chip">Soldering</span><span class="chip">Prototyping</span></div></article>
+          <article class="card"><div class="icon">⌘</div><h3>IoT & Robotics</h3><p>Pengembangan perangkat cerdas, otomasi, dan sistem monitoring berbasis mikrokontroler.</p><div class="chips"><span class="chip">Arduino</span><span class="chip">ESP32</span><span class="chip">Monitoring</span><span class="chip">Automation</span></div></article>
+          <article class="card"><div class="icon">⌨</div><h3>Web & Digital Solutions</h3><p>Pembuatan website dan sistem berbasis web untuk mendukung aktivitas individu maupun organisasi.</p><div class="chips"><span class="chip">Web development</span><span class="chip">Programming</span><span class="chip">Information system</span></div></article>
+          <article class="card"><div class="icon">◈</div><h3>Technology Supplies</h3><p>Penyediaan komponen dan perlengkapan untuk proyek elektronika dan pengembangan IoT.</p><div class="chips"><span class="chip">Sensor</span><span class="chip">Module</span><span class="chip">Microcontroller</span><span class="chip">Cable</span></div></article>
+          <article class="card"><div class="icon">＋</div><h3>Custom Projects</h3><p>Diskusikan kebutuhan khusus untuk pengembangan perangkat atau solusi teknologi yang sesuai.</p><div class="chips"><span class="chip">Konsultasi</span><span class="chip">Riset awal</span><span class="chip">Custom solution</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="container about-grid">
+        <div class="about-panel"><div><div class="eyebrow">Tentang NAVY</div><div class="big">NAVY<span style="color:#55baff">.</span></div></div><p>Technology & Digital Solutions<br>Menghubungkan kebutuhan dengan solusi teknologi.</p></div>
+        <div class="about-copy"><div class="kicker">Mengenal kami</div><h2>Teknologi seharusnya membantu, bukan mempersulit.</h2><p>NAVY Technology adalah brand layanan teknologi yang menggabungkan penyewaan perangkat, layanan elektronika, pengembangan IoT, web development, dan penyediaan komponen.</p><p>Kami ingin membuat kebutuhan teknologi lebih mudah dijangkau melalui layanan yang praktis, komunikatif, dan berorientasi pada kebutuhan pengguna.</p>
+          <div class="ticks"><div class="tick">Solusi sesuai kebutuhan</div><div class="tick">Layanan lintas bidang</div><div class="tick">Pendekatan praktis</div><div class="tick">Terus berkembang</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proses">
+      <div class="container"><div class="section-head"><div class="kicker">Cara kerja</div><h2>Mulai dari kebutuhan, berakhir dengan solusi.</h2><p>Alur sederhana agar kebutuhanmu bisa dipahami dengan jelas.</p></div>
+        <div class="process-grid">
+          <div class="step"><b>01 · Ceritakan kebutuhan</b><span>Jelaskan perangkat, layanan, atau proyek yang kamu perlukan.</span></div>
+          <div class="step"><b>02 · Diskusikan solusi</b><span>Kami membantu mengidentifikasi opsi dan ruang lingkup pekerjaan.</span></div>
+          <div class="step"><b>03 · Konfirmasi dan proses</b><span>Detail, biaya, jadwal, dan ketentuan disepakati sebelum pengerjaan.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="container contact-grid">
+        <div><div class="kicker" style="color:#8dccff">Hubungi kami</div><h2>Punya kebutuhan teknologi?</h2><p>Ceritakan kebutuhanmu. Kami dapat membantu mencari pendekatan yang sesuai untuk perangkat, proyek elektronika, IoT, maupun website.</p><a class="btn btn-primary" href="mailto:EMAIL_KAMU">Mulai konsultasi ↗</a></div>
+        <div class="contact-box">
+          <h3 style="margin:0 0 10px;color:var(--navy)">Informasi kontak</h3>
+          <div class="contact-row"><small>WhatsApp</small><strong>Tambahkan nomor WhatsApp bisnis</strong></div>
+          <div class="contact-row"><small>Email</small><strong>Tambahkan email bisnis</strong></div>
+          <div class="contact-row"><small>Instagram</small><strong>Tambahkan username Instagram</strong></div>
+          <div class="contact-row"><small>Lokasi layanan</small><strong>Tambahkan area operasional</strong></div>
+          <p style="font-size:.76rem;margin:13px 0 0;color:#71819a">Ganti informasi di atas dengan kontak resmi sebelum website dipublikasikan.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><div><span class="footer-brand">NAVY</span> · Technology & Digital Solutions</div><div>© <span id="year"></span> NAVY Technology. All rights reserved.</div></div></footer>
+  <script>
+    function toggleMenu(){const n=document.getElementById('navlinks');const b=document.querySelector('.menu-btn');n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'))}
+    function closeMenu(){document.getElementById('navlinks').classList.remove('open');document.querySelector('.menu-btn').setAttribute('aria-expanded','false')}
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
